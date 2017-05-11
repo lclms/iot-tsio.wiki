@@ -20,6 +20,8 @@ Aceder a Import e depois em Clipboard.
 
 De seguida importar
 
+o ficheiro disponível aqui [iot flow](https://github.com/lclms/iot-tsio/blob/master/iot_tsio)
+
 ![](https://github.com/lclms/iot-tsio/blob/master/img/24.JPG)
 
 Depois da importação surgira os nodes, pode aceder aos dashboard por via do endereço 
