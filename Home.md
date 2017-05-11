@@ -9,6 +9,8 @@ Pretende-se implementar uma solução de IoT com recurso a várias tecnologias.
 
 * Linux Containers
 * Node Red
+* mongoDB
+* MQTT
 
 Para implementar esta solução, o guia de ajuda esta dividido em áreas temáticas descritas de seguida. 
 
