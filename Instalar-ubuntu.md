@@ -65,17 +65,22 @@ De seguida vamos fazer o update e o upgrade ao Ubuntu. Aceder ao terminal.
 ![](https://github.com/lclms/iot-tsio/blob/master/img/15.JPG)
 
 Atualizar o sistema, normalmente é relativamente rápido. Seguir os seguintes comandos.
+
 `sudo apt-get update`
 
 Este passo pode ser um pouco mais demorado que o update
+
 `sudo apt-get upgrade`
 
 Verificamos novamente se existe atualizações
+
 `sudo apt-get update`
 
 Remover os ficheiros desnecessário 
+
 `sudo apt-get  - y autoremove` 
 
 Reiniciar o sistema
+
 `reboot`
 
